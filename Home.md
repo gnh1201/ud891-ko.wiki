@@ -15,4 +15,5 @@
 
 # Translated by
 - 주식회사 광은통신 서비스개발부
+- Catswords Manager - http://exts.kr
 - gnh1201@gmail.com
