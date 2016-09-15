@@ -9,3 +9,7 @@
 - Checklist (https://www.youtube.com/watch?v=_bA6nnNqmZY)
 - Quiz: Using WebAIM Checklist (https://www.youtube.com/watch?v=bEEp7MeAfx0)
 - Answer: Using WebAIM Checklist (https://www.youtube.com/watch?v=WYyJCGfI3-I)
+- Gear Shift into Course Practicalities (https://www.youtube.com/watch?v=VbilNVsZNRE)
+
+## Lesson 2 - Focus
+
