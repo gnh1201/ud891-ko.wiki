@@ -1,4 +1,11 @@
 # Video List of UD891
 
 ## Lesson 1 - Overview
-- Introduction to Accessability (https://www.youtube.com/watch?v=29OWH58721I)
+- Introduction to Accessibility (https://www.youtube.com/watch?v=29OWH58721I)
+- What is Accessibility (https://www.youtube.com/watch?v=3w7imFuXD8k)
+- Understanding the diversity of users (https://www.youtube.com/watch?v=LdVlbO7_hz8)
+- Using a Screen Reader (https://www.youtube.com/watch?v=QW_dUs9D1oQ)
+- Quiz: Experiencing a screen reader (https://www.youtube.com/watch?v=X23efNtsL1I)
+- Checklist (https://www.youtube.com/watch?v=_bA6nnNqmZY)
+- Quiz: Using WebAIM Checklist (https://www.youtube.com/watch?v=bEEp7MeAfx0)
+- Answer: Using WebAIM Checklist (https://www.youtube.com/watch?v=WYyJCGfI3-I)
