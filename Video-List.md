@@ -12,4 +12,11 @@
 - Gear Shift into Course Practicalities (https://www.youtube.com/watch?v=VbilNVsZNRE)
 
 ## Lesson 2 - Focus
+- Introduction to Focus (https://www.youtube.com/watch?v=UgjswqeeoTE)
+- What is Focus? (https://www.youtube.com/watch?v=pZtO4l6Wg5s)
+- Quiz: Experiencing Focus (https://www.youtube.com/watch?v=_aT9XWHN1-c)
+- Answer: Experiencing Focus (https://www.youtube.com/watch?v=D0P5gZ4xLUE)
+- DOM Order Matters (https://www.youtube.com/watch?v=-Ic5-P1ij9k)
+- Quiz: Fixing DOM Order (https://www.youtube.com/watch?v=o5I5JbDILaA)
+- Answer: Fixing DOM Order (https://www.youtube.com/watch?v=XLSOW166mwE)
 
