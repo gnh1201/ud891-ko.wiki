@@ -11,4 +11,4 @@
 - https://github.com/gnh1201/ud891/wiki/Lesson-3-Semantics-Basics
 - https://github.com/gnh1201/ud891/wiki/Lesson-4-Semantics-Navigating-Content
 - https://github.com/gnh1201/ud891/wiki/Lesson-5-ARIA
-- https://github.com/gnh1201/ud891/wiki/Lesson-5-Style
+- https://github.com/gnh1201/ud891/wiki/Lesson-6-Style
