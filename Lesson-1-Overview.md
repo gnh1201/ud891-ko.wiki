@@ -15,7 +15,7 @@
 - Permanent (영구적 장애) : 영구적으로 회복될 수 없는 장애
 - Situational (가변적 장애) : 상황에 따라 장애가 될 수도 되지 않을 수도 있는 장애
 
-# Lesson 1- Overview (제 1강 - 개요)
+# Lesson 1 - Overview (제 1강 - 개요)
 
 1. Broken Arm(팔 골절) 장애는 어디에 해당되는가?
     팔 골절은 Motor impairment (운동성 장애)에 해당되며 이는 Temporary(일시적 장애)이다.
