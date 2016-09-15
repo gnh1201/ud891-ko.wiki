@@ -23,3 +23,27 @@
 - Deciding whats in focus (https://www.youtube.com/watch?v=JsUs1L_RNKY)
 - Quiz: Which Elements Should Have Focus? (https://www.youtube.com/watch?v=b-79VKP4zsw)
 - Answer: Which Elements Should Have Focus? (https://www.youtube.com/watch?v=7us5kyw4ObI)
+- Managing Focus (https://www.youtube.com/watch?v=ifW_oy9hajU)
+- Quiz: Manage Focus Yourself (https://www.youtube.com/watch?v=bSIMnruTOKU)
+- Answer: Manage Focus Yourself (https://www.youtube.com/watch?v=kOkwSPMG5XQ)
+- Skip Links (https://www.youtube.com/watch?v=rD3db6-vmuo)
+- Focus in Complex Components (https://www.youtube.com/watch?v=rPumANoosUQ)
+- Keyboard Design Patterns (https://www.youtube.com/watch?v=i26AnhWMZPE)
+- Quiz: Implementing Keyboard Event Listeners (https://www.youtube.com/watch?v=K5DhDLpjdlA)
+- Offscreen Content (https://www.youtube.com/watch?v=SCUVXoTqq_g)
+- Quiz: Implementing Offscreen Content (https://www.youtube.com/watch?v=yvV1_fXYPVU)
+- Answer: Implementing Offscreen Content (https://www.youtube.com/watch?v=DC5GQh8UR2o)
+- Modals and Keyboard Traps (https://www.youtube.com/watch?v=BoAsayPVogE)
+- Lesson 2 Outro (https://www.youtube.com/watch?v=wOFnYgGOd9g)
+
+## Lesson 3 - Semantics Basics
+- Updating.
+
+## Lesson 4 - Semantics Navigating Content
+- Updating.
+
+## Lesson 5 - ARIA
+- Updating.
+
+## Lesson 6 - Style
+- Updating.
