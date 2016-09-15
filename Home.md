@@ -12,3 +12,7 @@
 - https://github.com/gnh1201/ud891/wiki/Lesson-4-Semantics-Navigating-Content
 - https://github.com/gnh1201/ud891/wiki/Lesson-5-ARIA
 - https://github.com/gnh1201/ud891/wiki/Lesson-6-Style
+
+# Translated by
+- 주식회사 광은통신 서비스개발부
+- gnh1201@gmail.com
