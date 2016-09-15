@@ -19,4 +19,7 @@
 - DOM Order Matters (https://www.youtube.com/watch?v=-Ic5-P1ij9k)
 - Quiz: Fixing DOM Order (https://www.youtube.com/watch?v=o5I5JbDILaA)
 - Answer: Fixing DOM Order (https://www.youtube.com/watch?v=XLSOW166mwE)
-
+- Using Tabindex (https://www.youtube.com/watch?v=rvG7L-gsSuo)
+- Deciding whats in focus (https://www.youtube.com/watch?v=JsUs1L_RNKY)
+- Quiz: Which Elements Should Have Focus? (https://www.youtube.com/watch?v=b-79VKP4zsw)
+- Answer: Which Elements Should Have Focus? (https://www.youtube.com/watch?v=7us5kyw4ObI)
