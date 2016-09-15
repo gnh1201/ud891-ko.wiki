@@ -42,3 +42,6 @@
     규칙번호(Rule Number): 2.4.2, POUR 구분(POUR Section): 운용성(Operable)
 
 Lesson 1 마침.
+
+# This article from
+http://blog.naver.com/isc7981/220813034824
