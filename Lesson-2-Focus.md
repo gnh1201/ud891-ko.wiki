@@ -14,5 +14,5 @@
 - Tabindex (탭 인덱스의 사용)
 - Skip Link (건너뛰기 링크의 사용)
 - Complex Elements (복합요소를 가진 객체)
-- Offscreen Contents(상황에 따라 화면을 벗어나는 내용)
+- Offscreen Contents (상황에 따라 화면을 벗어나는 내용)
 
