@@ -15,6 +15,7 @@
 - Skip Link (건너뛰기 링크의 사용)
 - Complex Elements (복합요소를 가진 객체)
 - Offscreen Contents (상황에 따라 화면을 벗어나는 내용)
+- Keyboard Trap (기본 기능에 의해 Tab키가 무력화되는 현상)
 
 ## Focus 1. DOM Order
 
@@ -26,4 +27,4 @@
 
 ## Focus 5. Offscreen Contents
 
-# Keyboard Trap 
+## Focus 6. Keyboard Trap 
